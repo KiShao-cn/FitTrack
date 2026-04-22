@@ -1,0 +1,46 @@
+/* FitTrack 全局 SCSS 变量 */
+
+/* 主题色 */
+$ft-primary: #4F46E5;
+$ft-primary-light: #818CF8;
+$ft-primary-dark: #3730A3;
+$ft-success: #10B981;
+$ft-warning: #F59E0B;
+$ft-danger: #EF4444;
+$ft-info: #6366F1;
+
+/* 中性色 */
+$ft-text-primary: #1F2937;
+$ft-text-secondary: #6B7280;
+$ft-text-placeholder: #9CA3AF;
+$ft-bg-page: #F3F4F6;
+$ft-bg-card: #FFFFFF;
+$ft-border: #E5E7EB;
+$ft-divider: #F3F4F6;
+
+/* 暗黑模式色 */
+$ft-dark-bg: #111827;
+$ft-dark-card: #1F2937;
+$ft-dark-text: #F9FAFB;
+$ft-dark-text-secondary: #9CA3AF;
+$ft-dark-border: #374151;
+
+/* 尺寸 */
+$ft-radius-sm: 8rpx;
+$ft-radius-md: 16rpx;
+$ft-radius-lg: 24rpx;
+$ft-radius-xl: 32rpx;
+
+/* 阴影 */
+$ft-shadow-sm: 0 2rpx 8rpx rgba(0, 0, 0, 0.04);
+$ft-shadow-md: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+$ft-shadow-lg: 0 8rpx 32rpx rgba(0, 0, 0, 0.12);
+
+/* 字体 */
+$ft-font-xs: 22rpx;
+$ft-font-sm: 24rpx;
+$ft-font-md: 28rpx;
+$ft-font-lg: 32rpx;
+$ft-font-xl: 36rpx;
+$ft-font-xxl: 48rpx;
+$ft-font-title: 60rpx;

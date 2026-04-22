@@ -1,0 +1,4 @@
+{
+  "cloudfunctionRoot": "cloudfunctions/",
+  "description": "与 package.json 同级，编译时会合并到 dist 下微信小程序工程；云函数目录在构建时被复制到输出目录。"
+}

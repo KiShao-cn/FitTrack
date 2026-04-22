@@ -1,0 +1,29 @@
+{
+  "name": "FitTrack",
+  "appid": "__UNI__FITTRACK",
+  "description": "FitTrack 健身日志 - 记录体重、训练、饮食，科学健身追踪",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "wxf2ddbc1037c8a6a0",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true
+    },
+    "usingComponents": true,
+    "lazyCodeLoading": "requiredComponents",
+    "darkmode": true,
+    "cloud": true,
+    "optimization": {
+      "subPackages": true
+    },
+    "permission": {
+      "scope.userLocation": {
+        "desc": "用于个性化健身建议"
+      }
+    }
+  }
+}
